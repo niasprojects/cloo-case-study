@@ -46,11 +46,11 @@ A few things are the same for everyone. The brief publishes itself at 6:00 every
 
 There are five layers, and most of the system is plain code. I only used AI where the job needed judgment or writing.
 
-1. **Ingestion.** Code checks a few hundred sources every 15 minutes and saves the title, link and date of anything new. It never stores whole articles.
-2. **Selection.** Code groups every mention of the same piece of work, scores how much the field is talking about it, and compares that with outside lists of what's big. A story can't be picked without an original source, like the paper or the lab's own post.
-3. **The agent pipeline.** Eight steps, each its own job that can safely retry. Smaller Claude models handle the narrow work, like deciding what's worth teaching and checking claims against quotes. The largest model only writes, edits and does the final read. Every call goes through one gateway that checks the output format and sets aside the worst-case cost before the call goes out.
-4. **Publishing.** At 6:00 AM one database transaction publishes the edition. It refuses anything that cites an unchecked claim or has no original source, so a bug in the app can't get around the rule.
-5. **The reader app.** Next.js on Vercel. Row-level security means each reader only ever sees published content and their own data.
+1. Ingestion. Code checks a few hundred sources every 15 minutes and saves the title, link and date of anything new. It never stores whole articles.
+2. Selection. Code groups every mention of the same piece of work, scores how much the field is talking about it, and compares that with outside lists of what's big. A story can't be picked without an original source, like the paper or the lab's own post.
+3. The agent pipeline. Eight steps, each its own job that can safely retry. Smaller Claude models handle the narrow work, like deciding what's worth teaching and checking claims against quotes. The largest model only writes, edits and does the final read. Every call goes through one gateway that checks the output format and sets aside the worst-case cost before the call goes out.
+4. Publishing. At 6:00 AM one database transaction publishes the edition. It refuses anything that cites an unchecked claim or has no original source, so a bug in the app can't get around the rule.
+5. The reader app. Next.js on Vercel. Row-level security means each reader only ever sees published content and their own data.
 
 Off to the side, a lesson keeper re-checks Foundations on a timer and re-reads sources for free before paying for any rewrite. At 5:00 AM a miss check looks for big stories Cloo doesn't have yet, and a health email at 6:40 tells me everything saved. There's more detail in [Architecture](01-architecture.md) and [Agents and models](02-agents-and-models.md).
 
@@ -68,12 +68,12 @@ I was the first user. Everything after that was about making it work for people 
 
 | | |
 | --- | --- |
-| **My role** | Founder and product manager. Every product, writing, ranking and agent design decision was mine. |
-| **How it was built** | I directed two AI coding agents, OpenAI's Codex and Anthropic's Claude Code, with specs, reviews and a lot of "no, try again." |
-| **Timeline** | First spec November 5, 2026. Live November 29, 2026. |
-| **Stack** | Next.js, Supabase (Postgres), Inngest, Vercel, Claude models with OpenAI as a fallback. |
-| **Budget** | About $100 a month for all AI calls. Free or entry tiers for everything else. Target of 30 to 40 cents per story. |
-| **Status** | Free beta for invited readers. |
+| My role | Founder and product manager. Every product, writing, ranking and agent design decision was mine. |
+| How it was built | I directed two AI coding agents, OpenAI's Codex and Anthropic's Claude Code, with specs, reviews and a lot of "no, try again." |
+| Timeline | First spec November 5, 2026. Live November 29, 2026. |
+| Stack | Next.js, Supabase (Postgres), Inngest, Vercel, Claude models with OpenAI as a fallback. |
+| Budget | About $100 a month for all AI calls. Free or entry tiers for everything else. Target of 30 to 40 cents per story. |
+| Status | Free beta for invited readers. |
 
 ## The rest of the case study
 

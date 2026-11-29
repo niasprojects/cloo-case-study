@@ -8,19 +8,19 @@ This was the most important design call in the system. Models are slow, cost mon
 
 | Step | Done by | Why |
 | --- | --- | --- |
-| Collect new items from ~200 sources | **Code** | Fetching and reading feeds is mechanical. |
-| Spot new labs nobody follows yet | **Code** | Counting independent mentions of an unknown name is a rule. A person approves before a new source is added. |
-| Rank what the field is talking about | **Code** | Attention can be counted: how many outlets, researchers and communities discuss the same work. In code, ranking is free, explainable, and can't be talked into anything by a clever headline. |
-| **Triage:** is this worth teaching, and what's the question? | **Smallest model** (Claude Haiku) | Needs judgment, but a narrow one. |
-| **Extractor:** pull out checkable claims, each with its exact quote | **Mid model** (Claude Sonnet) | Needs careful reading. Code then confirms every quote appears word for word in the source. |
-| **Connector:** link claims to Foundations lessons and earlier claims | **Mid model** | Needs to understand how ideas relate. |
-| **Checker:** is each claim supported by its quote? | **Mid model, high effort** | Needs judgment. Number and absolute-word checks run in code first, for free. |
-| **Drafter:** write the lesson, and score how relevant it is to each role | **Top model** (Claude Opus) | The hardest language job. The same call scores relevance for each role card, at no extra cost. |
-| **Editor:** repair what the checks flagged | **Top model** | Fixes wording without losing what was checked. |
-| **Sentence trace:** does every sentence match a checked claim? | **Mid model** plus code | |
-| **Read-through:** fresh eyes on flow, voice, numbers and the main point | **Top model** | Judges the whole lesson as a reader would. |
-| **Newcomer read** (Foundations only): where would a smart beginner get lost? | **Top model** | A separate reader, not the writer, marks every place it would stop or reread. |
-| Publish, the miss check, the health email | **Code** | Rules. |
+| Collect new items from ~200 sources | Code | Fetching and reading feeds is mechanical. |
+| Spot new labs nobody follows yet | Code | Counting independent mentions of an unknown name is a rule. A person approves before a new source is added. |
+| Rank what the field is talking about | Code | Attention can be counted: how many outlets, researchers and communities discuss the same work. In code, ranking is free, explainable, and can't be talked into anything by a clever headline. |
+| Triage: is this worth teaching, and what's the question? | Smallest model (Claude Haiku) | Needs judgment, but a narrow one. |
+| Extractor: pull out checkable claims, each with its exact quote | Mid model (Claude Sonnet) | Needs careful reading. Code then confirms every quote appears word for word in the source. |
+| Connector: link claims to Foundations lessons and earlier claims | Mid model | Needs to understand how ideas relate. |
+| Checker: is each claim supported by its quote? | Mid model, high effort | Needs judgment. Number and absolute-word checks run in code first, for free. |
+| Drafter: write the lesson, and score how relevant it is to each role | Top model (Claude Opus) | The hardest language job. The same call scores relevance for each role card, at no extra cost. |
+| Editor: repair what the checks flagged | Top model | Fixes wording without losing what was checked. |
+| Sentence trace: does every sentence match a checked claim? | Mid model plus code | |
+| Read-through: fresh eyes on flow, voice, numbers and the main point | Top model | Judges the whole lesson as a reader would. |
+| Newcomer read (Foundations only): where would a smart beginner get lost? | Top model | A separate reader, not the writer, marks every place it would stop or reread. |
+| Publish, the miss check, the health email | Code | Rules. |
 
 Every agent gets one structured object in and must return one structured object that fits a strict schema. Agents never browse, never call tools and never touch the database. Agents and prompts are documented in one map in the repository, with each agent's job, model, inputs, outputs and the code checks that run after it, so I always knew what each agent was given and what it was allowed to do.
 
@@ -48,15 +48,15 @@ I thought of the agents as a relay team. Each one hands its baton to the next, a
 
 ## What Cloo reads
 
-About 200 sources I chose: AI labs and companies, individual researchers, paper sites, and a few pages it watches for changes, like pricing pages. Community sites, tech outlets, newsletters and podcasts count only as signals of attention, never as evidence. A story needs an original source (the paper, the lab's own post, the release) to be picked, because Cloo teaches from evidence, not from coverage of coverage.
+About 200 sources I chose: AI labs and companies, individual researchers, paper sites, and a few pages it watches for changes, like pricing pages. Community sites, tech outlets, newsletters and podcasts count only as signals of attention, never as evidence. A story needs an original source (the paper, the lab's own post, the release) to be picked, because Cloo teaches from the evidence itself. Coverage of coverage doesn't count.
 
 X is off. Its official API charges per post read, and I ruled out scraping it. I'd rather have Cloo learn from what people on X are discussing through public roundups than pay for, or break the rules for, the raw feed.
 
 ## Never miss the story everyone is talking about
 
-Two days before launch, a test showed that a major story the whole field was discussing never made Cloo's list. Three things had gone wrong: the collector wasn't running on a schedule, podcasts were outscoring news in the ranking, and a story with only press coverage couldn't be picked at all. I made a rule: **the brief has to lead with what the field is most talking about.** It became four changes.
+Two days before launch, a test showed that a major story the whole field was discussing never made Cloo's list. Three things had gone wrong: the collector wasn't running on a schedule, podcasts were outscoring news in the ranking, and a story with only press coverage couldn't be picked at all. I made a rule: the brief has to lead with what the field is most talking about. It became four changes.
 
-Cloo now checks its picks against several free outside lists of what the field is reading, which I call referees. A story the referees agree is big skips the ranking cutoff, even if Cloo hasn't collected the original yet. If the original can't be collected yet, Cloo can write from one trusted news report, clearly labeled ("Reuters reported that..."). A big story that fails a check gets up to two repair passes, and any sentence that still fails is cut, not the story. Finally, nothing vanishes quietly. At 5:00 AM the miss check lists any big story Cloo still lacks, and held top stories wait on the editor page for a two-minute look.
+Cloo now checks its picks against several free outside lists of what the field is reading, which I call referees. A story the referees agree is big skips the ranking cutoff, even if Cloo hasn't collected the original yet. If the original can't be collected yet, Cloo can write from one trusted news report, clearly labeled ("Reuters reported that..."). A big story that fails a check gets up to two repair passes, and if a sentence still fails, that sentence goes and the story stays. Finally, nothing vanishes quietly. At 5:00 AM the miss check lists any big story Cloo still lacks, and held top stories wait on the editor page for a two-minute look.
 
 ## Role lenses inside the pipeline
 

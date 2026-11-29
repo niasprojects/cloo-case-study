@@ -20,7 +20,7 @@ flowchart LR
 
 Two coding agents built Cloo alongside me: Codex wrote most of the Foundations lessons and Claude Code reviewed them, rewrote the gold examples and wired the rules into the pipeline. Neither made a writing call on its own. Every rule below is one I chose after reading the output, and the repository enforces that: any change to a prompt, the style guide or the role advice has to show the old and new wording side by side and wait for my approval.
 
-It started before there was any pipeline. On November 8, handing the first specs to Codex, I noticed the app's wording was "quite awkward" and realized the tone I'd been describing in conversation hadn't made it into anything the builder read. By November 18 I was checking every output by hand for whether a newcomer could follow it, and my question about the style guide was a product question, not a writing one: when a model applies these rules across very different papers, where will it get confused, and how do we make the rules clear enough to work every time? Some of my notes were blunt. On one draft, where a pronoun had lost track of what it pointed to, I wrote back: "who is the it that's returning!!"
+It started before there was any pipeline. On November 8, handing the first specs to Codex, I noticed the app's wording was "quite awkward" and realized the tone I'd been describing in conversation hadn't made it into anything the builder read. By November 18 I was checking every output by hand for whether a newcomer could follow it, and my question about the style guide turned out to be a product question: when a model applies these rules across very different papers, where will it get confused, and how do we make the rules clear enough to work every time? Some of my notes were blunt. On one draft, where a pronoun had lost track of what it pointed to, I wrote back: "who is the it that's returning!!"
 
 One early decision made the rest possible. On November 20, I had the writer agents read the style guide file directly as their instructions, instead of a separate prompt someone would have to keep in sync. From then on, editing the guide was editing the writer.
 
@@ -34,7 +34,7 @@ On November 21, the pipeline produced its first fully checked story, on Google's
 
 The problems were specific. The headline was a question nobody was asking. The story never said what Neon was. It dumped eight benchmark names with no explanation of any of them, said "Google reports" in nearly every sentence, and narrated its own process ("the checked passages contain no result published by an outside evaluator"). The quiz felt like a gotcha rather than something that left you smarter.
 
-I set a north star for the rewrite: **every line should sound like a sharp colleague walking you through the news**, not someone following rules. Then I turned each complaint into a rule that applies to every kind of story, not just launches: the headline states the news, the story says what something is before using it, it picks a few results and explains them instead of dumping a list, it gives credit and caveats once instead of everywhere, and it never narrates its own process.
+I set a north star for the rewrite: every line should sound like a sharp colleague walking you through the news. It shouldn't sound like someone working through a rulebook. Then I turned each complaint into a rule that applies to every kind of story, including launches: the headline states the news, the story says what something is before using it, it picks a few results and explains them instead of dumping a list, it gives credit and caveats once instead of everywhere, and it never narrates its own process.
 
 The rewrite opened like this:
 
@@ -44,7 +44,7 @@ The rewrite opened like this:
 
 It then explained what a leaderboard is, in one plain sentence, before using one. That paragraph became the seed of a full Foundations lesson on reading benchmarks and leaderboards, because I realized that skill was exactly what readers were missing.
 
-**What I learned:** the bad version came from an earlier, reasonable rule ("teach a launch as the company's own claims"). Applied by a machine with no sense of proportion, a good rule became a hedge in every sentence. Rules for writing need a limit built in, which is why "one caveat per story" is as important as "include a caveat."
+What I learned: the bad version came from an earlier, reasonable rule ("teach a launch as the company's own claims"). Applied by a machine with no sense of proportion, a good rule became a hedge in every sentence. Rules for writing need a limit built in, which is why "one caveat per story" is as important as "include a caveat."
 
 ## Round 2: small things a reader feels but cannot name
 
@@ -56,9 +56,9 @@ I also learned that I prefer flowing prose that makes you want to keep reading o
 
 Foundations is Cloo's library of the basics (what a weight is, what a context window is, how agents fail), kept current over time. I set the bar for it on November 21: it should read like the passionate professor people fight to get into, teaching very smart graduates who are new to AI. Assume no prior knowledge but give real depth and rigor. No babying, no unexplained jargon (a lesson that drops "pass@1" without saying what it means fails), and nothing a source doesn't support. Sources had to be first-hand: original papers, the labs' own writing, researchers and the leaderboards' own pages, never news summaries. Codex wrote the first batch from original papers and lab documentation. Every fact checked out. But reading them, I could feel the seams: each paragraph satisfied a rule, and the reader was left to connect them.
 
-Claude Code rewrote one lesson, Weights, as a gold example and put it next to the original draft so the difference was visible. I accepted that version, and the rule it demonstrated became a section of the writing handbook: **every sentence earns the next one.**
+Claude Code rewrote one lesson, Weights, as a gold example and put it next to the original draft so the difference was visible. I accepted that version, and the rule it demonstrated became a section of the writing handbook: every sentence earns the next one.
 
-To catch what I would otherwise catch by hand, we added a **newcomer read**: a separate model, not the writer, reads each lesson as a very smart graduate with no AI background and marks every spot where it would get lost or stop to reread. The writer gets one pass to fix those notes, then whatever is left comes to me. I capped it at one rerun on purpose. A loop of machines polishing for each other costs money and drifts toward bland.
+To catch what I would otherwise catch by hand, we added a newcomer read: a separate model, not the writer, reads each lesson as a very smart graduate with no AI background and marks every spot where it would get lost or stop to reread. The writer gets one pass to fix those notes, then whatever is left comes to me. I capped it at one rerun on purpose. A loop of machines polishing for each other costs money and drifts toward bland.
 
 The review notes to Codex over the next day show how granular this got. The lesson on prompting cited a 2023 Stanford study called "Lost in the Middle" but never said its actual finding: models used information best when it sat at the beginning or end of their input, and worst in the middle. That one sentence is the memorable idea of the whole lesson, and it was missing. Other notes cut disclaimers that "show the machinery," asked for a source to be named in full once and then just called "the study," and moved a dense percentage out of an opening where it was the first thing a reader saw.
 
@@ -66,9 +66,9 @@ The review notes to Codex over the next day show how granular this got. The less
 
 On November 23 I read the revised Weights lesson and asked that question. The prose was choppy: short, one-fact sentences in a row, each technically clear, none connected. The cause turned out to be our own checks. A code rule warned whenever a sentence ran over 15 words, and the handbook prescribed a fixed order of sections. The writer was obeying both, and the result read like a checklist.
 
-So I removed sentence length limits from lesson prose (headlines and interface text keep theirs), dropped the fixed section order, and set a new rule: **write each lesson as one connected explanation, the way a person would say it out loud, then cut it into parts.** Curiosity questions are allowed only when the very next paragraph answers them, never as hooks.
+So I removed sentence length limits from lesson prose (headlines and interface text keep theirs), dropped the fixed section order, and set a new rule: write each lesson as one connected explanation, the way a person would say it out loud, then cut it into parts. Curiosity questions are allowed only when the very next paragraph answers them, never as hooks.
 
-That same day I made several decisions about what a lesson must do, not just how it sounds. The one I care most about: every "why" gets answered inside the lesson, not left for the reader to wonder about. The one readers notice first: quick checks ask you to apply the idea to a new situation, never to recall what the text said, or as I put it, "not like an SAT reading question where it's what did Bob tell Selena." Every part also ends with a short recap and a small diagram, drawn as a hand sketch in the browser so it feels human and costs nothing to generate.
+That same day I made several decisions about what a lesson has to do, beyond how it sounds. The one I care most about: every "why" gets answered inside the lesson, so the reader isn't left wondering. The one readers notice first: quick checks ask you to apply the idea to a new situation, never to recall what the text said, or as I put it, "not like an SAT reading question where it's what did Bob tell Selena." Every part also ends with a short recap and a small diagram, drawn as a hand sketch in the browser so it feels human and costs nothing to generate.
 
 ## Round 5: the right example, and the right level
 

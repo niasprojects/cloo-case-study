@@ -33,7 +33,7 @@ The writing work is where having two agents paid off. Codex drafted the first Fo
 
 The biggest one was to run the real thing early. Two weeks of building in pieces looked like progress, and then the first real story through the whole pipeline found more problems in a day than a week of tests had.
 
-When the agents felt slow, the problem was usually the setup, not the model. On November 19 I was frustrated: everything was slow and testing was painful. What fixed it was a fast local test loop, a test copy of the database that one script brings up to date, and a runner that pushes one story through the whole pipeline whenever I ask.
+When the agents felt slow, the problem was usually my setup. The model was fine. On November 19 I was frustrated: everything was slow and testing was painful. What fixed it was a fast local test loop, a test copy of the database that one script brings up to date, and a runner that pushes one story through the whole pipeline whenever I ask.
 
 Feedback only sticks if it's written where the agent has to read it. What I said in chat got lost between sessions and tools. What I wrote into the style guide, which is literally the writer's prompt, stayed. The same goes for overcorrecting. Every rule I added fixed one problem and could cause another if it was applied without judgment, so I started building limits into the rules themselves, like "once," "one caveat" and "at most two."
 

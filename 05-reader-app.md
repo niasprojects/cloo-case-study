@@ -15,13 +15,13 @@ flowchart LR
     Companies["Companies<br/>follow the labs you care about<br/>(coming soon)"]
 ```
 
-**Today** is up to five stories, never forced to fill a number. Each story has a short, inviting title with the real news headline under it, a lesson-length explanation, an optional "More details" section, a quick check, and a note for your kind of work. Stories are ordered by how relevant they are to your role card. A "Big stories you should know" shelf keeps the landmark stories of the past month within reach, so a reader who was away for a week can catch up first.
+Today is up to five stories, never forced to fill a number. Each story has a short, inviting title with the real news headline under it, a lesson-length explanation, an optional "More details" section, a quick check, and a note for your kind of work. Stories are ordered by how relevant they are to your role card. A "Big stories you should know" shelf keeps the landmark stories of the past month within reach, so a reader who was away for a week can catch up first.
 
-**Foundations** is the library. The core path is 25 short lessons, 12 of them live at launch, plus tracks for going deep on one area.
+Foundations is the library. The core path is 25 short lessons, 12 of them live at launch, plus tracks for going deep on one area.
 
-**Pathways** are short reading lists on one subject, in the right order, so you never have to work out what to read next. Cloo keeps your place.
+Pathways are short reading lists on one subject, in the right order, so you never have to work out what to read next. Cloo keeps your place.
 
-**Companies** is coming soon. The copy says it the way I wanted Cloo to sound: "Keep tabs on the best AI companies. Pick your favorite AI companies and let Cloo watch for new updates. Fresh drops straight to you, coming very soon :)"
+Companies is coming soon. The copy says it the way I wanted Cloo to sound: "Keep tabs on the best AI companies. Pick your favorite AI companies and let Cloo watch for new updates. Fresh drops straight to you, coming very soon :)"
 
 ![Foundations index on desktop](screens/desktop-foundations.png)
 
@@ -49,7 +49,7 @@ At the end, "For your work" has a note for your role card, a tool you can reuse 
 
 ## How it looks and feels
 
-I wanted Cloo to look human, not AI-made. The design is editorial: a serif for reading (Newsreader), a clean sans-serif for the interface (IBM Plex Sans), and a dark ink background by default, with a light theme.
+I wanted Cloo to look like a person made it. The design is editorial: a serif for reading (Newsreader), a clean sans-serif for the interface (IBM Plex Sans), and a dark ink background by default, with a light theme.
 
 Each color has one job, because inconsistency is the fastest way to make a product feel careless. Yellow is Cloo's pencil. It underlines the page's subject word once, marks things you can open when you hover, puts a thin line under real jargon (first use only, at most twice a paragraph), and points to where to start. Green is you: the logo and your own progress, like finished checks, what you've read and what you follow.
 
