@@ -2,7 +2,7 @@
 
 *Part 5 of the Cloo case study.*
 
-I wanted keeping up with AI to feel like learning something, the opposite of scrolling a feed. On November 5, while reviewing the first mockups, I wrote down the principle that shaped every screen after it: nothing can be information overload, and it shouldn't feed FOMO. It needs to be helpful and make you better at your job, whether you're an AI strategist, a PM or an investor.
+I wanted keeping up with AI to feel like learning something, the opposite of scrolling a feed. On November 5, while reviewing the first mockups, I wrote down the principle that shaped every screen after it. Nothing can be information overload, and it shouldn't feed FOMO. It needs to be helpful and make you better at your job, whether you're an AI strategist, a PM or an investor.
 
 ## Four tabs, one idea each
 
@@ -43,22 +43,22 @@ I cut everything else from setup. There's no follow-up question, because the car
 
 A lesson title is allowed to be a question if it hooks you ("What really changes inside an AI model when it learns?"). News headlines never are. The reading time sits at the top, and the main read stays under 8.5 minutes, with extra depth folded into short "Go deeper" sections. If the lesson has changed since you read it, a note at the top says what changed.
 
-Each part ends with "In short": one line on the concept and a small numbered diagram. The diagram is drawn from the lesson's own data, so it costs nothing to make and updates when the lesson does. Then there's an optional quick check with a Skip button. It asks you to use the idea somewhere new. The weights lesson teaches with house prices, and its quick check is about food delivery times.
+Each part ends with "In short," one line on the concept and a small numbered diagram. The diagram is drawn from the lesson's own data, so it costs nothing to make and updates when the lesson does. Then there's an optional quick check with a Skip button. It asks you to use the idea somewhere new. The weights lesson teaches with house prices, and its quick check is about food delivery times.
 
 At the end, "For your work" has a note for your role card, a tool you can reuse ("Your toolkit"), and the next two lessons to read. "People to know" points to the people who shaped the idea, like Andrej Karpathy and his free course on building neural networks from scratch.
 
 ## How it looks and feels
 
-I wanted Cloo to look like a person made it. The design is editorial: a serif for reading (Newsreader), a clean sans-serif for the interface (IBM Plex Sans), and a dark ink background by default, with a light theme.
+I wanted Cloo to look like a person made it. The design is editorial, with a serif for reading (Newsreader), a clean sans-serif for the interface (IBM Plex Sans), and a dark ink background by default, with a light theme.
 
-Each color has one job, because inconsistency is the fastest way to make a product feel careless. Yellow is Cloo's pencil. It underlines the page's subject word once, marks things you can open when you hover, puts a thin line under real jargon (first use only, at most twice a paragraph), and points to where to start. Green is you: the logo and your own progress, like finished checks, what you've read and what you follow.
+Each color has one job, because inconsistency is the fastest way to make a product feel careless. Yellow is Cloo's pencil. It underlines the page's subject word once, marks things you can open when you hover, puts a thin line under real jargon (first use only, at most twice a paragraph), and points to where to start. Green is for you. It's the logo and your own progress, like finished checks, what you've read and what you follow.
 
 I also wanted a few small moments that feel made by a person. The glasses in the logo glance around while a page loads. A pair of small watercolor-style flowers sometimes blooms in the margin where a reader lingers. Interface copy is meant to be smart and a little cheeky, inviting to people from all walks of life, and never annoying. Sign-in emails come in Cloo's colors and voice.
 
 ## Web first
 
-The very first spec was iPhone-first, with a web reader on the side. On November 12, I switched to web first: it's faster to ship, works on every phone through the browser, and lets me test with real readers before paying for app store accounts. It works in in-app browsers too, because that's where people land when they tap a shared link. Native apps come later, on the same data.
+The very first spec was iPhone-first, with a web reader on the side. On November 12, I switched to web first because it's faster to ship, works on every phone through the browser, and lets me test with real readers before paying for app store accounts. It works in in-app browsers too, because that's where people land when they tap a shared link. Native apps come later, on the same data.
 
 ---
 
-*Next: [the decision log](06-decision-log.md).*
+*Next up is [the decision log](06-decision-log.md).*

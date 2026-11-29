@@ -4,7 +4,7 @@
 
 ## Plain code where a rule can be written down, a model only where it can't
 
-This was the most important design call in the system. Models are slow, cost money, and can be wrong in ways that are hard to spot. Code is free, fast and does the same thing every time. So I drew the line on purpose: if I could write the rule down, code does it. A model is used only where the job needs judgment or language, and then on the cheapest model that does the job well.
+This was the most important design call in the system. Models are slow, cost money, and can be wrong in ways that are hard to spot. Code is free, fast and does the same thing every time. So I drew the line on purpose. If I could write the rule down, code does it. A model is used only where the job needs judgment or language, and then on the cheapest model that does the job well.
 
 | Step | Done by | Why |
 | --- | --- | --- |
@@ -48,13 +48,13 @@ I thought of the agents as a relay team. Each one hands its baton to the next, a
 
 ## What Cloo reads
 
-About 200 sources I chose: AI labs and companies, individual researchers, paper sites, and a few pages it watches for changes, like pricing pages. Community sites, tech outlets, newsletters and podcasts count only as signals of attention, never as evidence. A story needs an original source (the paper, the lab's own post, the release) to be picked, because Cloo teaches from the evidence itself. Coverage of coverage doesn't count.
+Cloo reads about 200 sources I chose, including AI labs and companies, individual researchers, paper sites, and a few pages it watches for changes, like pricing pages. Community sites, tech outlets, newsletters and podcasts count only as signals of attention, never as evidence. A story needs an original source (the paper, the lab's own post, the release) to be picked, because Cloo teaches from the evidence itself. Coverage of coverage doesn't count.
 
 X is off. Its official API charges per post read, and I ruled out scraping it. I'd rather have Cloo learn from what people on X are discussing through public roundups than pay for, or break the rules for, the raw feed.
 
 ## Never miss the story everyone is talking about
 
-Two days before launch, a test showed that a major story the whole field was discussing never made Cloo's list. Three things had gone wrong: the collector wasn't running on a schedule, podcasts were outscoring news in the ranking, and a story with only press coverage couldn't be picked at all. I made a rule: the brief has to lead with what the field is most talking about. It became four changes.
+Two days before launch, a test showed that a major story the whole field was discussing never made Cloo's list. Three things had gone wrong. The collector wasn't running on a schedule, podcasts were outscoring news in the ranking, and a story with only press coverage couldn't be picked at all. I made a rule that the brief has to lead with what the field is most talking about. It became four changes.
 
 Cloo now checks its picks against several free outside lists of what the field is reading, which I call referees. A story the referees agree is big skips the ranking cutoff, even if Cloo hasn't collected the original yet. If the original can't be collected yet, Cloo can write from one trusted news report, clearly labeled ("Reuters reported that..."). A big story that fails a check gets up to two repair passes, and if a sentence still fails, that sentence goes and the story stays. Finally, nothing vanishes quietly. At 5:00 AM the miss check lists any big story Cloo still lacks, and held top stories wait on the editor page for a two-minute look.
 
@@ -68,4 +68,4 @@ Every Foundations lesson has a timer, shorter for fast-moving topics. When a tim
 
 ---
 
-*Next: [working with a small budget](03-money.md).*
+*Next up is [working with a small budget](03-money.md).*

@@ -2,7 +2,7 @@
 
 *Part 3 of the Cloo case study.*
 
-I built Cloo with my own money, and early on I made a plain rule for myself: no more debt. I wanted Cloo to be a profitable solo business, and that starts with not spending money it hasn't earned. That rule shaped the architecture as much as any product idea did.
+I built Cloo with my own money, and early on I made a plain rule for myself, which was no more debt. I wanted Cloo to be a profitable solo business, and that starts with not spending money it hasn't earned. That rule shaped the architecture as much as any product idea did.
 
 ## The constraints I set
 
@@ -19,7 +19,7 @@ I built Cloo with my own money, and early on I made a plain rule for myself: no 
 
 On November 21, after the first full test runs, I added up what I'd spent on AI calls since November 12: $9.47 across 93 calls, and not one article a reader could see yet. One clean story had cost about 84 cents, and a single writing pass on another cost about a dollar. At three stories a day that's around $90 a month for writing alone, before Foundations or anything else.
 
-I didn't want to cut quality to fix that. I asked for the cost to come down without touching what readers get, and I set a second rule: no paying for wasted calls. Fix the writing by hand or with free checks first, then pay for a rerun only when it's needed.
+I didn't want to cut quality to fix that. I asked for the cost to come down without touching what readers get, and I set a second rule, which was no paying for wasted calls. Fix the writing by hand or with free checks first, then pay for a rerun only when it's needed.
 
 ## How the cost came down
 
@@ -51,4 +51,4 @@ I want Cloo to make good, honest money as a solo business. The beta is free to i
 
 ---
 
-*Next: [the hardest part, writing that sounds like a person](04-writing.md).*
+*Next up is the hardest part, [writing that sounds like a person](04-writing.md).*

@@ -2,7 +2,7 @@
 
 *Part 1 of the Cloo case study.*
 
-I wanted Cloo to run like a newsroom that never sleeps and never needs me to press a button: read the field all day, decide what's worth teaching, write and check it overnight, and publish at 6:00 every morning. This page shows the pieces and how they fit.
+I wanted Cloo to run like a newsroom that never sleeps and never needs me to press a button. It reads the field all day, decides what's worth teaching, writes and checks overnight, and publishes at 6:00 every morning. This page shows the pieces and how they fit.
 
 ## The whole system on one page
 
@@ -22,7 +22,7 @@ Every AI call goes through one gateway file. It logs tokens and cost, reserves t
 
 Cloo stores titles, links, dates and short excerpts of what it reads, never whole articles. For fact-checking it can read a paper's full text privately, but only where the site's robots.txt allows it, and readers see Cloo's own explanation with a sentence or two of quotation at most.
 
-Every published story and lesson keeps its versions. Nothing changes silently: a revision needs a note, and a reader who already read a lesson sees what changed since.
+Every published story and lesson keeps its versions. Nothing changes silently. A revision needs a note, and a reader who already read a lesson sees what changed since.
 
 ## The daily rhythm
 
@@ -36,7 +36,7 @@ Every published story and lesson keeps its versions. Nothing changes silently: a
 | 6:00 AM | Publish the brief | No |
 | 6:40 AM | Health email | No |
 
-Collecting and ranking run all day. Writing runs whenever a story is ready, and in the evening and overnight it goes through a half-price batch queue. At 5:00 the miss check compares Cloo's picks against what the rest of the field is talking about. At 6:00 the brief publishes itself: up to five checked stories from the last seven days, most talked about first. At 6:40 a health email confirms that the brief, the miss check and collection all saved.
+Collecting and ranking run all day. Writing runs whenever a story is ready, and in the evening and overnight it goes through a half-price batch queue. At 5:00 the miss check compares Cloo's picks against what the rest of the field is talking about. At 6:00 the brief publishes itself with up to five checked stories from the last seven days, most talked about first. At 6:40 a health email confirms that the brief, the miss check and collection all saved.
 
 ## Running it without me
 
@@ -62,4 +62,4 @@ Agents never write to the database. They return data, and code saves it. Every a
 
 ---
 
-*Next: [agents and models](02-agents-and-models.md).*
+*Next up is [agents and models](02-agents-and-models.md).*

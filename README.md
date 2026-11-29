@@ -1,6 +1,6 @@
 # Cloo
 
-Cloo is a daily AI brief and a library of short lessons for people who work near AI and want to actually understand it. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026. The tagline on the home page is the whole pitch: stay current on AI without living on X.
+Cloo is a daily AI brief and a library of short lessons for people who work near AI and want to actually understand it. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026. The tagline on the home page says it best. Stay current on AI without living on X.
 
 I'm Parnia, a product manager working on agentic chatbots at a bank. I built Cloo on the side, and this is the story of why, how, and the calls I made along the way.
 
@@ -14,7 +14,7 @@ I'm not the only one hearing them. PM candidates at Sierra, an AI agent company,
 
 There's no shortage of good material. YouTube has great explainers, there are newsletters and podcasts I'd recommend to anyone, and the labs write clearly about their own work. The trouble is that it all comes in pieces. One video explains how a model works, a newsletter covers this week's launch, a thread argues about what it means, and you're left to connect them yourself, between meetings. Most of it you watch once and forget by Friday. And very little of it tells you what to do with it in your own job.
 
-Cloo is built for those people: the 61% who feel they can't keep up, and the 43% who feel their skills are falling behind. They don't need more content. So the question I kept asking was why they would open Cloo instead of all of that. My answer is that Cloo puts it in order for you. It tells one connected story, from today's news down to the ideas underneath it, and it's designed so you remember what you learn and can apply it in your own role. Three things make that work.
+Cloo is built for the 61% who feel they can't keep up, and the 43% who feel their skills are falling behind. They don't need more content. So the question I kept asking was why they would open Cloo instead of all of that. My answer is that Cloo puts it in order for you. It tells one connected story, from today's news down to the ideas underneath it, and it's designed so you remember what you learn and can apply it in your own role. Three things make that work.
 
 First, it talks about your work. A new model launch means one thing to an engineer shipping an agent and something else to the person selling it, the investor pricing it, or the lawyer worried about who it could hurt. Cloo writes a note for each of those readers, in the voice of someone really good at that job, and gives them something concrete they can use that week.
 
@@ -22,7 +22,7 @@ Second, it's built to make you smarter over time. Under the daily brief is a lib
 
 Third, you can trust it. Every morning it leads with what the field is actually talking about, and every sentence goes back to a checked claim from an original source. Getting that right took weeks of reading real output and a lot of small decisions about what good looks like.
 
-The way I put it to myself while building: it has to run like a well-oiled machine for the news, the briefs and the lessons, so people can keep up without living on X and actually learn, remember and use it at work.
+The way I put it to myself while building was that it has to run like a well-oiled machine for the news, the briefs and the lessons, so people can keep up without living on X and actually learn, remember and use it at work.
 
 ## What it looks like for each person
 
@@ -34,11 +34,11 @@ I designed Cloo one person at a time. Setup asks one question, "Which of these s
 
 If you build with AI (engineer, PM, founder), you see the building stories first. A model launch comes with what it changes about what you can ship, which claims are the company's and which anyone has tested, and a check to run before you switch. Terms like "context window" are explained in the sentence, with the full lesson a tap away.
 
-If you work in deployment or go-to-market, like sales, solutions engineering or customer success, you get the same news from the customer's side: what it means for a conversation you're having this week, and a question worth asking in your next vendor review.
+If you work in deployment or go-to-market, like sales, solutions engineering or customer success, you get the same news from the customer's side. You see what it means for a conversation you're having this week, and a question worth asking in your next vendor review.
 
-Investors and strategists get the stories that move markets, with an honest read on what the evidence shows and what it doesn't. People in policy, law and ethics get each story through the questions their work asks: what rule applies, what has to be disclosed, and who could be harmed as it scales. Students get the ideas they'll be expected to know, in an order that builds, and the names of the people worth learning from. And if you skip the question, you get the Generalist view, which is the most important stories for the whole industry.
+Investors and strategists get the stories that move markets, with an honest read on what the evidence shows and what it doesn't. People in policy, law and ethics get each story through the questions their work asks, like what rule applies, what has to be disclosed, and who could be harmed as it scales. Students get the ideas they'll be expected to know, in an order that builds, and the names of the people worth learning from. And if you skip the question, you get the Generalist view, which is the most important stories for the whole industry.
 
-A few things are the same for everyone. The brief publishes itself at 6:00 every morning with up to five stories, and it never pads to hit a number. Lessons take under nine minutes and show the reading time up front. If you've been away, Cloo shows you the big stories you missed before today's. And nothing changes quietly: if a lesson you read gets updated, you'll see a note.
+A few things are the same for everyone. The brief publishes itself at 6:00 every morning with up to five stories, and it never pads to hit a number. Lessons take under nine minutes and show the reading time up front. If you've been away, Cloo shows you the big stories you missed before today's. And nothing changes quietly. If a lesson you read gets updated, you'll see a note.
 
 ## How it works
 
@@ -62,7 +62,7 @@ On November 12, while I was still deciding whether to keep going, I wrote this t
 
 Later I found the surveys above and realized how many people felt the same way. What I kept noticing was the FOMO, and how many empty words get passed around. That isn't because people aren't smart. It's because they're busy, and keeping up with AI is close to a second job. So I wanted something a professional could read on the subway on the way to work, and a student could skim walking between classes, and come away actually understanding one more thing than they did yesterday.
 
-I was the first user. Everything after that was about making it work for people in other seats: engineers, salespeople, investors, policy people, students.
+I was the first user. Everything after that was about making it work for people in other seats, like engineers, salespeople, investors, policy people and students.
 
 ## At a glance
 
@@ -77,13 +77,13 @@ I was the first user. Everything after that was about making it work for people 
 
 ## The rest of the case study
 
-1. [Architecture](01-architecture.md): the services, the daily schedule, and how it runs without me.
-2. [Agents and models](02-agents-and-models.md): which steps are code, which are models, and which models.
-3. [Working with a small budget](03-money.md): my money constraints and what they changed.
-4. [Writing that sounds like a person](04-writing.md): the hardest part, and the many rounds it took.
-5. [The reader app](05-reader-app.md): screens and design choices.
-6. [Decision log](06-decision-log.md): the big calls, what drove each one, and what I gave up.
-7. [Building with AI coding agents](07-building-with-ai-agents.md): how I ran two coding agents and kept the product decisions mine.
+1. [Architecture](01-architecture.md) covers the services, the daily schedule, and how it runs without me.
+2. [Agents and models](02-agents-and-models.md) shows which steps are code, which are models, and which models.
+3. [Working with a small budget](03-money.md) is about my money constraints and what they changed.
+4. [Writing that sounds like a person](04-writing.md) is the hardest part, and the many rounds it took.
+5. [The reader app](05-reader-app.md) walks through the screens and design choices.
+6. [Decision log](06-decision-log.md) lists the big calls, what drove each one, and what I gave up.
+7. [Building with AI coding agents](07-building-with-ai-agents.md) is how I ran two coding agents and kept the product decisions mine.
 
 ## What I'd do differently
 
@@ -91,13 +91,13 @@ I'd run one real story through the whole pipeline much earlier. For two weeks I 
 
 I'd keep pull requests small from the start. My first one ended up at 74 commits and about 22,000 lines. After that the rule was one goal per pull request, merged within a day or two.
 
-And I'd write the voice down before writing any prompts. Writing was the trickiest part of the whole build. I wanted Cloo to write like the best professor you ever had, the one people fight to get into, but for people who aren't in the class: a PM between meetings, a salesperson before a call, a student between lectures. That professor starts with an example you already understand, says what a thing is before naming it, answers every "why," and never talks down to you. Models drift the other way, toward hedged, generic sentences full of jargon. It took eight rounds of reading real output and rewriting the rules ([Writing that sounds like a person](04-writing.md) walks through them), and it got better fastest once my style guide became the writer's instructions word for word. Before that, my notes lived in chat and kept getting lost between tools.
+And I'd write the voice down before writing any prompts. Writing was the trickiest part of the whole build. I wanted Cloo to write like the best professor you ever had, the one people fight to get into, but for people who aren't in the class, like a PM between meetings, a salesperson before a call, or a student between lectures. That professor starts with an example you already understand, says what a thing is before naming it, answers every "why," and never talks down to you. Models drift the other way, toward hedged, generic sentences full of jargon. It took eight rounds of reading real output and rewriting the rules ([Writing that sounds like a person](04-writing.md) walks through them), and it got better fastest once my style guide became the writer's instructions word for word. Before that, my notes lived in chat and kept getting lost between tools.
 
 ## What I'm watching next
 
-To be honest about where it stands: the lessons already do the remembering and applying well, with recaps, diagrams, quick checks and a note for each role. The daily brief is newer, and the link from a news story down to the lesson underneath it isn't as visible on screen as I want yet. That's the next round of design work.
+To be honest about where it stands, the lessons already do the remembering and applying well, with recaps, diagrams, quick checks and a note for each role. The daily brief is newer, and the link from a news story down to the lesson underneath it isn't as visible on screen as I want yet. That's the next round of design work.
 
-The number I care about most is the one I started with. 61% of workers in Henley's survey said they can't keep up. I want Cloo readers to say the opposite, so I'll be asking beta readers whether they feel more caught up than when they started. Beyond that, the beta is really testing three things: whether people come back without me nudging them, whether they reopen a lesson when it's been updated, and whether the role notes feel like they were written for their job. After that come custom pathways, interview prep, and a paid plan I want to try at around $10 a month.
+The number I care about most is the one I started with. 61% of workers in Henley's survey said they can't keep up. I want Cloo readers to say the opposite, so I'll be asking beta readers whether they feel more caught up than when they started. Beyond that, the beta is really testing whether people come back without me nudging them, whether they reopen a lesson when it's been updated, and whether the role notes feel like they were written for their job. After that come custom pathways, interview prep, and a paid plan I want to try at around $10 a month.
 
 ## Built with
 
