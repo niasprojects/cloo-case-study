@@ -17,6 +17,16 @@ flowchart LR
 
 Today is up to five stories, never forced to fill a number. Each story has a short, inviting title with the real news headline under it, a lesson-length explanation, an optional "More details" section, a quick check, and a note for your kind of work. Stories are ordered by how relevant they are to your role card. A "Big stories you should know" shelf keeps the landmark stories of the past month within reach, so a reader who was away for a week can catch up first.
 
+![Today on desktop, with sample stories](screens/desktop-today.png)
+
+These screenshots show Today with sample stories from Cloo's test set, taken on launch day before the first live brief went out. The top box is the brief itself, with the subject word "today" underlined in Cloo's yellow pencil, a count of stories and minutes, and one line on how they were picked. Under it sits the quiet "Big stories you should know" shelf.
+
+| Today on a phone | A story with "Catch up first" |
+| --- | --- |
+| ![Today on a phone](screens/phone-today.png) | ![Catch up first under a story title](screens/desktop-story-catch-up.png) |
+
+When a story builds on earlier news, a short "Catch up first" line sits right under its title and links to those stories, so nobody has to read today's news without the context behind it.
+
 Foundations is the library. The core path is 25 short lessons, 12 of them live at launch, plus tracks for going deep on one area.
 
 Pathways are short reading lists on one subject, in the right order, so you never have to work out what to read next. Cloo keeps your place.
@@ -53,7 +63,7 @@ I wanted Cloo to look like a person made it. The design is editorial, with a ser
 
 Each color has one job, because inconsistency is the fastest way to make a product feel careless. Yellow is Cloo's pencil. It underlines the page's subject word once, marks things you can open when you hover, puts a thin line under real jargon (first use only, at most twice a paragraph), and points to where to start. Green is for you. It's the logo and your own progress, like finished checks, what you've read and what you follow.
 
-I also wanted a few small moments that feel made by a person. The glasses in the logo glance around while a page loads. A pair of small watercolor-style flowers sometimes blooms in the margin where a reader lingers. Interface copy is meant to be smart and a little cheeky, inviting to people from all walks of life, and never annoying. Sign-in emails come in Cloo's colors and voice.
+I also wanted a few small moments that feel made by a person. The glasses in the logo glance around while a page loads. A pair of small, soft yellow flowers sometimes blooms in the margin where a reader lingers, and the same pair marks where to start in Foundations. Interface copy is meant to be smart and a little cheeky, inviting to people from all walks of life, and never annoying. Sign-in emails come in Cloo's colors and voice.
 
 ## Web first
 
