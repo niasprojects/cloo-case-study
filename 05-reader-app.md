@@ -17,9 +17,9 @@ flowchart LR
 
 Today is up to five stories, never forced to fill a number. Each story has a short, inviting title with the real news headline under it, a lesson-length explanation, an optional "More details" section, a quick check, and a note for your kind of work. Stories are ordered by how relevant they are to your role card. A "Big stories you should know" shelf keeps the landmark stories of the past month within reach, so a reader who was away for a week can catch up first.
 
-![Today on desktop, with sample stories](screens/desktop-today.png)
+![Today on desktop, November 30](screens/desktop-today.png)
 
-These screenshots show Today with sample stories from Cloo's test set, taken on launch day before the first live brief went out. The top box is the brief itself, with the subject word "today" underlined in Cloo's yellow pencil, a count of stories and minutes, and one line on how they were picked. Under it sits the quiet "Big stories you should know" shelf.
+These screenshots show the first brief Cloo published on its own, at 6:00 AM on November 30. The top box is the brief itself, with the subject word "today" underlined in Cloo's yellow pencil, a count of stories and minutes, and one line on how they were picked. Under it sits the quiet "Big stories you should know" shelf.
 
 | Today on a phone | A story with "Catch up first" |
 | --- | --- |
