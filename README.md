@@ -1,8 +1,8 @@
 # Cloo
 
-Cloo is a daily AI brief and a library of short lessons for people who work near AI and want to actually understand it. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026. The tagline on the home page says it best. Stay current on AI without living on X.
-
 I'm Parnia, a product manager working on agentic chatbots at a bank. I built Cloo on the side, and this is the story of why, how, and the calls I made along the way.
+
+Cloo is a daily AI brief and a library of short lessons for people who work near AI and want to actually understand it. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026. The tagline on the home page says it best. Stay current on AI without living on X.
 
 ![Cloo's home page](screens/desktop-home.png)
 
