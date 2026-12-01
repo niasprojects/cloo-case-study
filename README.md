@@ -4,7 +4,13 @@ I'm Parnia, a product manager working on agentic chatbots at a bank. I built Clo
 
 Cloo is a daily AI brief and a library of short lessons for people who work near AI and want to actually understand it. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026. The tagline on the home page says it best. Stay current on AI without living on X.
 
-![Cloo's home page](screens/desktop-home.png)
+<img src="screens/demo.gif" alt="A 20 second walk through readcloo.com on a phone" width="300" align="right">
+
+I wrote the first spec on November 5 and Cloo went live on November 29. Every morning it reads a few hundred sources, picks what people in AI are talking about, checks each claim against the original, and writes it up for five kinds of readers. It launched with 12 lessons and 72 notes written for specific jobs, on about $100 a month of AI calls. I made the product and writing calls, and two AI coding agents wrote the code.
+
+The clip is the real site on a phone, from the home page to today's brief and into a lesson.
+
+<br clear="right">
 
 ## Why I think it's worth opening every morning
 
@@ -14,7 +20,7 @@ I'm not the only one hearing them. PM candidates at Sierra, an AI agent company,
 
 There's no shortage of good material. YouTube has great explainers, there are newsletters and podcasts I'd recommend to anyone, and the labs write clearly about their own work. The trouble is that it all comes in pieces. One video explains how a model works, a newsletter covers this week's launch, a thread argues about what it means, and you're left to connect them yourself, between meetings. Most of it you watch once and forget by Friday. And very little of it tells you what to do with it in your own job.
 
-Cloo is built for the 61% who feel they can't keep up, and the 43% who feel their skills are falling behind. They don't need more content. So the question I kept asking was why they would open Cloo instead of all of that. My answer is that Cloo puts it in order for you. It tells one connected story, from today's news down to the ideas underneath it, and it's designed so you remember what you learn and can apply it in your own role. Three things make that work.
+Cloo is built for those people. They don't need more content. So the question I kept asking was why they would open Cloo instead of all of that. My answer is that Cloo puts it in order for you. It tells one connected story, from today's news down to the ideas underneath it, and it's designed so you remember what you learn and can apply it in your own role. Three things make that work.
 
 First, it talks about your work. A new model launch means one thing to an engineer shipping an agent and something else to the person selling it, the investor pricing it, or the lawyer worried about who it could hurt. Cloo writes a note for each of those readers, in the voice of someone really good at that job, and gives them something concrete they can use that week.
 
@@ -32,27 +38,37 @@ I designed Cloo one person at a time. Setup asks one question, "Which of these s
 | --- | --- | --- | --- |
 | ![Role cards](screens/phone-setup.png) | ![Weights lesson](screens/phone-weights-top.png) | ![Recap](screens/phone-weights-recap.png) | ![Quick check](screens/phone-weights-check.png) |
 
-If you build with AI (engineer, PM, founder), you see the building stories first. A model launch comes with what it changes about what you can ship, which claims are the company's and which anyone has tested, and a check to run before you switch. Terms like "context window" are explained in the sentence, with the full lesson a tap away.
+If you build with AI, a model launch comes with what it changes about what you can ship and a check to run before you switch. If you work in sales or customer success, you get the same news from the customer's side. Investors get an honest read on what the evidence shows, policy and legal readers get the rule that applies and who could be harmed, and students get the ideas they'll be expected to know. Skip the question and you get the Generalist view.
 
-If you work in deployment or go-to-market, like sales, solutions engineering or customer success, you get the same news from the customer's side. You see what it means for a conversation you're having this week, and a question worth asking in your next vendor review.
-
-Investors and strategists get the stories that move markets, with an honest read on what the evidence shows and what it doesn't. People in policy, law and ethics get each story through the questions their work asks, like what rule applies, what has to be disclosed, and who could be harmed as it scales. Students get the ideas they'll be expected to know, in an order that builds, and the names of the people worth learning from. And if you skip the question, you get the Generalist view, which is the most important stories for the whole industry.
-
-A few things are the same for everyone. The brief publishes itself at 6:00 every morning with up to five stories, and it never pads to hit a number. Lessons take under nine minutes and show the reading time up front. If you've been away, Cloo shows you the big stories you missed before today's. And nothing changes quietly. If a lesson you read gets updated, you'll see a note.
+Everyone gets up to five stories at 6:00 every morning, never padded to hit a number, and lessons that take under nine minutes. If you've been away, Cloo shows you the big stories you missed first.
 
 ## How it works
 
 ![Cloo's architecture](screens/architecture.png)
 
-There are five layers, and most of the system is plain code. I only used AI where the job needed judgment or writing.
+Most of the system is plain code, and I only used AI where the job needed judgment or writing. Code collects and ranks the news. A chain of Claude models, smallest first, decides what's worth teaching, checks each claim and writes the story. At 6:00 AM one database transaction publishes the brief, and it refuses anything that cites an unchecked claim. [Architecture](01-architecture.md) and [Agents and models](02-agents-and-models.md) go into the detail.
 
-1. Ingestion. Code checks a few hundred sources every 15 minutes and saves the title, link and date of anything new. It never stores whole articles.
-2. Selection. Code groups every mention of the same piece of work, scores how much the field is talking about it, and compares that with outside lists of what's big. A story can't be picked without an original source, like the paper or the lab's own post.
-3. The agent pipeline. Eight steps, each its own job that can safely retry. Smaller Claude models handle the narrow work, like deciding what's worth teaching and checking claims against quotes. The largest model only writes, edits and does the final read. Every call goes through one gateway that checks the output format and sets aside the worst-case cost before the call goes out.
-4. Publishing. At 6:00 AM one database transaction publishes the edition. It refuses anything that cites an unchecked claim or has no original source, so a bug in the app can't get around the rule.
-5. The reader app. Next.js on Vercel. Row-level security means each reader only ever sees published content and their own data.
+## How I know it's good
 
-Off to the side, a lesson keeper re-checks Foundations on a timer and re-reads sources for free before paying for any rewrite. At 5:00 AM a miss check looks for big stories Cloo doesn't have yet, and a health email at 6:40 tells me everything saved. There's more detail in [Architecture](01-architecture.md) and [Agents and models](02-agents-and-models.md).
+I can't read every story myself every morning, so the checking had to be built in.
+
+Every claim in a story needs an exact quote from its source, and code makes sure that quote is really there, word for word. Then a model checks whether the quote actually backs up the claim. Once the story is written, every sentence has to trace back to a checked claim. The last read asks a different question, which is whether the story got the main point right. Every sentence can be true and the story can still miss what happened. Lessons also get read by a model playing a smart newcomer, and it marks every spot where it would get lost.
+
+Some of it is just rules in code. Filler phrases get blocked before anyone sees them. The publishing step won't let a story out if it cites a claim nobody checked. And at 5:00 every morning, Cloo compares its picks with outside lists of what people are reading, so I find out if it missed something big.
+
+I also asked Codex to look over the ranking and pipeline like a reviewer would, without changing anything, and then fixed what it found.
+
+What I can't tell yet is whether it actually helps people. As of December 1, Cloo keeps a private log of when someone opens and finishes a story or lesson. That's how I'll see whether people come back.
+
+## Since launch
+
+The first few days were mostly fixing what I saw once it was live.
+
+On December 1 only one story went out. Four others got stuck overnight because Cloo couldn't read their original source. Now a stuck story gets tried again every hour before 6:00, for free. I also found that one of the overnight alarms had quietly skipped a night, so those moved to the database's own timers.
+
+I noticed the brief was drifting toward general AI news that a busy person couldn't do much with. So now Cloo asks how much someone could actually use a story at work. If it's general news and the answer is not much, it shows up as one headline under "Also in the news" instead of a full story, which also saves the cost of writing it. Two of the five spots now go to new research.
+
+Stories and lessons are now short cards you tap through, and the last card offers the next story, the lesson behind it, and a way to share.
 
 ## How it started
 
@@ -60,9 +76,9 @@ On November 12, while I was still deciding whether to keep going, I wrote this t
 
 > AI moves at the speed of Twitter, but Twitter is a bubble. If you're not inside it, you're not at the frontier, and you don't even know how fast things are moving. People repeat buzzwords like agents, reasoning and scaling without really understanding them. That's not because they aren't smart. Unless researching AI is your full-time job, you don't have the time to dig in, and you can't afford to pay someone to do it for you. I have a pile of saved articles I never get back to. If I'm lucky I read one, and five more show up. But my job, and every AI job interview, expects me to keep up and explain how this applies to our work and our world.
 
-Later I found the surveys above and realized how many people felt the same way. What I kept noticing was the FOMO, and how many empty words get passed around. That isn't because people aren't smart. It's because they're busy, and keeping up with AI is close to a second job. So I wanted something a professional could read on the subway on the way to work, and a student could skim walking between classes, and come away actually understanding one more thing than they did yesterday.
+Later I found the surveys above and realized how many people felt the same way. Keeping up with AI is close to a second job. I wanted something a professional could read on the subway on the way to work, and a student could skim walking between classes, and come away actually understanding one more thing than they did yesterday.
 
-I was the first user. Everything after that was about making it work for people in other seats, like engineers, salespeople, investors, policy people and students.
+I was the first user. Everything after that was about making it work for people in other seats.
 
 ## At a glance
 
@@ -87,20 +103,28 @@ I was the first user. Everything after that was about making it work for people 
 
 ## What I'd do differently
 
-I'd run one real story through the whole pipeline much earlier. For two weeks I tested pieces on their own, and the first real story on November 20 surfaced more problems in a day (stories held for no good reason, clunky writing, cost) than a week of tests had.
+I'd run one real story through the whole pipeline much earlier. The first real story on November 20 surfaced more problems in a day than a week of tests had.
 
 I'd keep pull requests small from the start. My first one ended up at 74 commits and about 22,000 lines. After that the rule was one goal per pull request, merged within a day or two.
 
-And I'd write the voice down before writing any prompts. Writing was the trickiest part of the whole build. I wanted Cloo to write like the best professor you ever had, the one people fight to get into, but for people who aren't in the class, like a PM between meetings, a salesperson before a call, or a student between lectures. That professor starts with an example you already understand, says what a thing is before naming it, answers every "why," and never talks down to you. Models drift the other way, toward hedged, generic sentences full of jargon. It took eight rounds of reading real output and rewriting the rules ([Writing that sounds like a person](04-writing.md) walks through them), and it got better fastest once my style guide became the writer's instructions word for word. Before that, my notes lived in chat and kept getting lost between tools.
+And I'd write the voice down before writing any prompts. Writing was the trickiest part of the whole build. I wanted Cloo to write like the best professor you ever had, for people who aren't in the class. It took [eight rounds](04-writing.md), and it got better fastest once my style guide became the writer's instructions word for word.
 
 ## What I'm watching next
 
 To be honest about where it stands, the lessons already do the remembering and applying well, with recaps, diagrams, quick checks and a note for each role. The daily brief is newer, and the link from a news story down to the lesson underneath it isn't as visible on screen as I want yet. That's the next round of design work.
 
-The number I care about most is the one I started with. 61% of workers in Henley's survey said they can't keep up. I want Cloo readers to say the opposite, so I'll be asking beta readers whether they feel more caught up than when they started. Beyond that, the beta is really testing whether people come back without me nudging them, whether they reopen a lesson when it's been updated, and whether the role notes feel like they were written for their job. After that come custom pathways, interview prep, and a paid plan I want to try at around $10 a month.
+The number I care about most is the one I started with. I want Cloo readers to be the opposite of Henley's 61%, so I'll be asking beta readers whether they feel more caught up than when they started. Beyond that, the beta is really testing whether people come back without me nudging them, whether they reopen a lesson when it's been updated, and whether the role notes feel like they were written for their job. After that come custom pathways, interview prep, and a paid plan I want to try at around $10 a month.
+
+## What building it taught me
+
+The role notes taught me the most. The same model launch is a different story for the engineer building on it, the person selling it, the investor pricing it, and the lawyer worried about it. To write those notes well I had to understand what each of those people's weeks look like, and what they'd actually do differently on Monday.
+
+Running agents every night on a small budget taught me the rest. Things break while I'm asleep. A source goes quiet, a story gets stuck, a schedule skips a night. I learned to plan for that up front with alarms, retries and spending caps, so the brief still goes out.
+
+Writing specs for two coding agents changed how I write requirements too. When a spec was vague, I got back exactly what I wrote and not what I meant.
 
 ## Built with
 
-Next.js on Vercel, Supabase, Inngest, Anthropic's Claude models (with OpenAI's as a fallback), Resend for email, Playwright for end-to-end tests, and Rough.js for the hand-sketched diagrams. The code was written by Codex and Claude Code and reviewed by me.
+Next.js on Vercel, Supabase, Inngest, Claude models with OpenAI as a fallback, Resend, Playwright and Rough.js.
 
 This repo is the write-up only. The app's code, prompts and editorial playbooks stay private.
