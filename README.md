@@ -4,13 +4,13 @@ I'm Parnia, a product manager working on agentic chatbots at a bank. I built Clo
 
 Cloo is a daily AI brief and a library of short lessons for people who work near AI and want to actually understand it. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026. The tagline on the home page says it best. Stay current on AI without living on X.
 
-<img src="screens/demo.gif" alt="A 20 second walk through readcloo.com on a phone" width="300" align="right">
+I wrote the first spec on November 5, so it took about three and a half weeks to get live. Every morning it reads a few hundred sources, picks what people in AI are talking about, checks each claim against the original, and writes it up for five kinds of readers. It launched with 12 lessons and 72 notes written for specific jobs, on about $100 a month of AI calls. I made the product and writing calls, and two AI coding agents wrote the code.
 
-I wrote the first spec on November 5 and Cloo went live on November 29. Every morning it reads a few hundred sources, picks what people in AI are talking about, checks each claim against the original, and writes it up for five kinds of readers. It launched with 12 lessons and 72 notes written for specific jobs, on about $100 a month of AI calls. I made the product and writing calls, and two AI coding agents wrote the code.
+Here's the real site on a phone, from the home page to today's brief and into a lesson.
 
-The clip is the real site on a phone, from the home page to today's brief and into a lesson.
-
-<br clear="right">
+<p align="center">
+  <img src="screens/demo.gif" alt="A short walk through readcloo.com on a phone" width="300">
+</p>
 
 ## Why I think it's worth opening every morning
 
