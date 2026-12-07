@@ -4,7 +4,9 @@ I'm Parnia, a product manager working on agentic chatbots at a bank. I built Clo
 
 Cloo is a small research companion that helps busy professionals keep up with the AI frontier and actually understand it. Each morning there's a short brief, and underneath it a library of lessons on the ideas behind the research. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026.
 
-I wrote the first spec on November 5, so it took about three and a half weeks to get live. Every morning it reads a few hundred sources, picks what people in AI are talking about, checks each claim against the original, and writes it up for five kinds of readers. It launched with 12 lessons and 72 notes written for specific jobs, on about $100 a month of AI calls. I made the product and writing calls, and two AI coding agents wrote the code.
+I wrote the first spec on November 5, so it took about three and a half weeks to get live. It launched with 12 lessons and 72 notes written for specific jobs, inside a fixed monthly limit on AI spend. I made the product and writing calls, and two AI coding agents wrote the code. For the beta I'm going deep on product readers first, and the other jobs are marked coming soon.
+
+Every night Cloo reads a few hundred sources. Most of them are research papers, posts from the AI labs about their own work, and a short list of outlets I trust. It notices what people in AI are talking about, because that's a good way to spot a story, but being popular never makes a claim true. Each story then has to answer five questions. How strong is the evidence? Does it change anything significant? Are people beyond the company discussing it? Is it useful to someone in your role? And why does it belong in the brief today? The few that hold up become a brief of up to three stories, and every claim in them is checked against the original before it goes out. I'm working on a public page that lists the sources Cloo reads, so anyone can see where the brief comes from.
 
 Here's the real site on a phone as it looks in December, from the home page to Today, through a story and into Foundations.
 
