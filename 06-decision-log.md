@@ -22,6 +22,10 @@ Every decision here is mine. The coding agents proposed options, built them and 
 | Nov 28 | Five role cards plus Generalist, built around what people do with AI. No follow-up questions. | One question at setup. Every extra question is a reason to leave. | Finer targeting. |
 | Nov 29 | Never miss what the field is talking about. Big stories skip the ranking cutoff. | The brief's whole job is to tell you what everyone is discussing. | Some purity: a story can lead from one trusted news report, clearly labeled, until the original is collected. |
 
+| Dec 1 | Research before general news. A story has to teach something you could use at work. | Busy people don't need more headlines. | Coverage of big news that isn't useful. |
+| Dec 6 | Go deep on product readers first, and mark the other jobs coming soon. | One great note beats six that are fine. | Breadth at launch. |
+| Dec 6 | Redesign to be as simple as possible, and stop adding new places. | The app was starting to feel generated. | Some features I liked, like a separate research tab. |
+
 ## Writing and teaching
 
 | When | Decision | The constraint behind it | What I gave up |
@@ -64,6 +68,8 @@ Every decision here is mine. The coding agents proposed options, built them and 
 | Nov 7 | Plan a Pro tier at about $10 a month, tested after the free beta. | Accessible to individuals, enough to run a solo business. | Higher price per customer. |
 | Nov 21 | 30 to 40 cents a story without lowering quality, and no paying for wasted calls. | The first stories cost about a dollar each. | Using the top model everywhere. |
 | Nov 29 | About $100 a month for all AI calls, enforced by caps, not by me checking bills daily. | Self-funded, and no daily hand steps. | Room for unplanned experiments. |
+| Dec 4 | A daily allowance paced from the month, every call counted at its worst case, and paid answers always saved first. | A monthly cap alone let a few busy days use most of the month. | Fewer new stories a day in December. |
+| Dec 6 | Three stories at most, and quiet days fill with the best of the week. | The budget covers one or two new stories a day. | A bigger daily brief. |
 
 ## Ownership
 

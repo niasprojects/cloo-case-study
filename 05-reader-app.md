@@ -57,7 +57,19 @@ Each part ends with "In short," one line on the concept and a small numbered dia
 
 At the end, "For your work" has a note for your role card, a tool you can reuse ("Your toolkit"), and the next two lessons to read. "People to know" points to the people who shaped the idea, like Andrej Karpathy and his free course on building neural networks from scratch.
 
-## How it looks and feels
+## The December redesign
+
+A week after launch I redesigned the app. The first version worked, but it had too many places, boxes and colors, and it was starting to feel generated. My rule for the redesign was to keep it as simple as possible and high quality, and to stop adding new places.
+
+| Home | Foundations |
+| --- | --- |
+| ![Home](screens/desktop-home.png) | ![Foundations](screens/desktop-foundations-dec.png) |
+
+The color is a deeper ink I called Midnight. The fonts are Petrona for reading and Figtree for the interface. I picked them partly because they aren't the fonts every AI app uses. Every story and topic gets a small drawn cover, so you can tell a paper about models from a chip story before you read a word. The yellow flowers from launch became one small white star, and words you can tap get a thin hand drawn underline.
+
+The rest was taking things away. Today is one calm list. A Save button replaced a separate glossary tab. Foundations has one switch between tracks by subject and pathways by goal, with a Start here track for anyone new.
+
+## How it looked at launch
 
 I wanted Cloo to look like a person made it. The design is editorial, with a serif for reading (Newsreader), a clean sans-serif for the interface (IBM Plex Sans), and a dark ink background by default, with a light theme.
 

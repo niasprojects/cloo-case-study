@@ -21,6 +21,18 @@ On November 21, after the first full test runs, I added up what I'd spent on AI 
 
 I didn't want to cut quality to fix that. I asked for the cost to come down without touching what readers get, and I set a second rule, which was no paying for wasted calls. Fix the writing by hand or with free checks first, then pay for a rerun only when it's needed.
 
+## Designing spend controls after a budget miss
+
+In early December the account limit did its job. Spending from December 1 to 3 reached the $75 limit on the AI account, the provider stopped taking calls, and no money went past it. The cost was one morning without a brief, on December 4.
+
+I traced where the money went. About 29% of it came from one step, the Connector, which links each new claim to earlier claims and lessons. It was being sent whole papers, around 300,000 tokens a call, when it only needed the passage around each claim. The other gap was pacing. There was a monthly cap but nothing per day, so a busy few days could use most of the month.
+
+I put four controls in place. The Connector now gets about 600 characters around each passage instead of the whole source. Each day gets an allowance paced from what's left in the month, so no single day can use more than its share. Every paid call is counted at its worst case before it starts, so a story can't pass $1.50 and a day can't pass its allowance. And an answer Cloo has already paid for is saved before any check runs on it, so a failed check never means paying twice.
+
+I asked Codex to review the controls as an outside engineer before they shipped. It found one more way a call could start near the end of a day's allowance and go over it, and that was fixed before merging.
+
+The result is that spending now follows a plan set at the start of each day. The trade off is fewer new stories in December, one or two a day, so the brief is three stories at most and quieter days fill with the best papers of the week.
+
 ## How the cost came down
 
 The biggest change was using the expensive model only where it earns its price. Claude Opus writes, edits and does the final read. Sonnet and Haiku, which cost a fraction as much, do the narrower jobs like pulling out claims, checking them and deciding what's worth teaching.
