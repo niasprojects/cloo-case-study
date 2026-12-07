@@ -96,6 +96,12 @@ The last round was about pitch. Headlines and the one-line summaries readers see
 
 Two format changes came from the same round. Every story now gets a short, inviting title with the real news headline underneath, because a good hook and a precise headline are different jobs. And jargon is marked with a thin pencil underline, at most two per paragraph and only on first use, with the meaning as a note under the paragraph instead of a pop-up. Everyday words stay unmarked.
 
+## Round 9: pictures only when they explain, notes only when they're useful
+
+In December I let stories carry a picture or a worked equation, the same way lessons do. The rule I set was restraint. A process diagram has to make a mechanism clearer, and an equation has to show a relationship, like how memory use grows with the length of what a model reads. If a picture would just decorate the story, it doesn't get one, so most stories won't have any. Numbers in a picture have to come from a checked claim, or be clearly labeled as an example and checked by hand.
+
+I held the "For your work" notes to the same standard. A note only appears when there's a real decision to make. The difference I kept pointing at was this. A generic note says "PMs should keep an eye on this." A useful one says "If your product has this constraint, test this change against what you have now before you switch." The first one fills space. The second one is something a PM could bring to a meeting.
+
 ## What this taught me about building with AI
 
 The first lesson was that a rule each sentence can satisfy on its own produces checklist prose. Adding more rules didn't fix it. One rule about connection did.

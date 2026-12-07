@@ -33,11 +33,11 @@ I asked Codex to review the controls as an outside engineer before they shipped.
 
 The result is that spending now follows a plan set at the start of each day.
 
-## Moving the writing off the paid path
+## An experiment in where the writing runs
 
-The controls kept spending inside the plan, but writing was still most of the cost, about $1 to $2.40 a story. So on December 7 I moved it. Each night a scheduled Claude session writes the stories on a subscription I already pay for, at no extra cost per story. It gets exactly the same input as the paid writer, and its draft goes through the same checks in code, so the quality bar doesn't move. The paid writer stays as a backup for anything the session doesn't finish.
+The controls kept spending inside the plan, but writing and reviewing was still most of the API cost, roughly $1 to $2.40 a story. So I'm testing a different setup. A scheduled Claude session drafts stories overnight on a plan I already pay for, gets the same input as the paid writer, and has to pass the same checks in code. The paid writer stays as a backup.
 
-The plan is to move the checking steps the same way, which would leave paid calls only for breaking stories during the day and bring the AI bill down to a few dollars a month. Most of the $100 budget then becomes room to grow instead of the cost of running.
+I'm careful about what that does and doesn't prove. It can lower what I pay per call, but it isn't free, it has limits on how much it can do, and it has to run reliably every night. Passing the same code checks also doesn't mean the writing is equally good. So I'm comparing both setups on the same saved inputs before relying on either, and I'll only report a cost or quality result once I have one.
 
 ## How the cost came down
 
@@ -65,7 +65,7 @@ I also skipped Apple sign-in, which needs a $99 a year developer account and can
 
 ## The business I'm aiming for
 
-I want Cloo to make good, honest money as a solo business. The beta is free to invited readers, and free means free, not lower quality. Later I plan to test a Pro plan at about $10 a month for more pathways and personal "changed since you read it" tracking. I picked $10 over $5 because at $5 I'd need twice the customers, and the support load that comes with them, to earn the same.
+I want Cloo to make good, honest money as a solo business. The beta is free to invited readers, and it gets the same care a paid plan would. Later I plan to test a Pro plan at about $10 a month for more pathways and personal "changed since you read it" tracking. I picked $10 over $5 because at $5 I'd need twice the customers, and the support load that comes with them, to earn the same.
 
 ---
 

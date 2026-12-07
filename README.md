@@ -62,6 +62,22 @@ I also asked Codex to look over the ranking and pipeline like a reviewer would, 
 
 What I can't tell yet is whether it actually helps people. As of December 1, Cloo keeps a private log of when someone opens and finishes a story or lesson. That's how I'll see whether people come back.
 
+## Deciding what deserves a busy reader's attention
+
+This is the call I've changed my mind on the most.
+
+On December 1 I added a gate that asked how much someone could actually use a story at work. It did what I wanted for general news. A widely covered story about the workers building AI data centers in Texas was fine journalism, but a busy PM couldn't do anything with it, and the gate kept it to one headline. Then I noticed the same gate could hold back research that matters a lot without being useful on Monday morning. A paper that changes what we think models can do might have no workplace use yet, and a reader still needs to know about it.
+
+So I separated the questions instead of folding them into one score. How strong is the evidence, meaning what does the source actually establish? How significant is it, meaning how much could it change what we understand or what models can do? Are independent people discussing it? What might this particular reader do differently? And why read it now? Evidence decides what Cloo can say. Attention helps Cloo notice a story, but it never makes a weak claim more believable, and four outlets repeating one announcement count as one source. A paper that claims a big result also gets described as a claim until other experts have checked it.
+
+The Texas story is the clearest case where popularity and significance pulled apart. It was one of the most covered stories that week and taught a reader very little. The opposite case is a dense paper only a few researchers are talking about that changes how something works. A good brief needs room for the second kind.
+
+I'm still turning these principles into the selection rules, so I'm not calling it done. Here's how I'll judge whether the brief earns a reader's time. I'll look at how many readers finish a story once they start it, whether they come back the next morning, and what beta readers say when I ask whether they used something from Cloo at work that week. And once a week I'll check one published story against its sources myself.
+
+I'd like readers to see the reasons too. The plan is a short public note on how Cloo picks stories, and a short reason on each one, like "Widely discussed" or "Important research."
+
+## Since launch
+
 ## Since launch
 
 The first two weeks were mostly fixing what I saw once it was live.
@@ -72,13 +88,13 @@ I noticed the brief was drifting toward general AI news that a busy person could
 
 In early December spending reached the AI account's limit after three busy days, and the limit held. I traced the cost to one step that was being sent whole papers, then built spend controls around it. Those are a daily allowance paced from the month, a hard limit per story, and saving every paid answer before it gets checked. Codex reviewed them before they shipped. [Working with a small budget](03-money.md) has the detail.
 
-Then I changed where the writing happens. Writing and reviewing a story was most of the cost, so each night a scheduled Claude session now writes the stories on a plan I already pay for. It gets exactly the same checked claims and sources the paid writer would, and its draft has to pass the same checks in code before it can be saved. The paid writer is still there as a backup for anything the session doesn't finish. The checking steps are moving the same way next, so paid calls are left for breaking stories during the day.
+I'm also trying a different way to run the writing. Writing and reviewing a story was most of the API cost, so I set up a scheduled Claude session to draft stories overnight on a plan I already pay for, with the paid writer kept as a backup. I'm treating it as an experiment, not a finished answer. Code checks can confirm that a quote exists and that every sentence traces to a checked claim, but they can't prove the writing is as good, and a session that writes and reviews its own story is a different setup from two separate steps. So before I rely on it, I'm comparing both ways on the same saved inputs, looking at errors, how clear the explanation is, how many stories pass, whether they're ready before 6:00, and the total cost including my own time. I'm also testing how the backup behaves when the session is missed, runs halfway, or overlaps with the paid writer.
 
-The brief is three stories at most, and I'd rather show fewer than pad it. On a quiet day Today fills with the best of the week, with agents first, then how models work, then frontier research, and the landmark papers are always there. I also took a few weaker stories off the lists without deleting them, so old links still work.
+The brief is three stories at most, and I'd rather show fewer than pad it. On a quiet day Today fills with the best of the week, with agents first, then how models work, then frontier research. I also took a few weaker stories off the lists without deleting them, so old links still work.
 
-Stories can now carry a simple picture or a worked equation when it actually explains the idea, in the same style as the lessons. Every number in one has to come from a checked claim. The 27 Start here lessons and 18 lessons on agents have been written and checked the same nightly way, and I'm cutting each one down to about ten cards before they go live.
+Stories can also carry a picture or a worked equation now, but only when it actually explains the idea, and "For your work" notes only show when there's a real decision to make. [Writing that sounds like a person](04-writing.md) has examples.
 
-I also kept the running costs down outside the AI calls. Test builds now only run for the live site and for branches I mark as previews, and the code checks run once per change instead of twice. And I fixed a caching mistake that was making pages slow, where Today kept skipping its own saved copy.
+I also kept running costs down outside the AI calls. Test builds now only run for the live site and for branches I mark as previews, and the code checks run once per change instead of twice. And I fixed a caching mistake that was making pages slow.
 
 On December 6 I redesigned the whole app. It's darker and calmer, with new fonts and small drawn covers for every story and topic. [The reader app](05-reader-app.md) walks through it.
 

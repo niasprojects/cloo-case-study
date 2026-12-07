@@ -24,7 +24,7 @@ This was the most important design call in the system. Models are slow, cost mon
 
 Every agent gets one structured object in and must return one structured object that fits a strict schema. Agents never browse, never call tools and never touch the database. Agents and prompts are documented in one map in the repository, with each agent's job, model, inputs, outputs and the code checks that run after it, so I always knew what each agent was given and what it was allowed to do.
 
-Since December 7, the writing and review steps run overnight in a scheduled Claude session instead of through the paid API. The session gets the same structured input as the paid writer and has to pass the same code checks, so the rules in this table still hold. The paid path is the backup.
+In December I started testing a second way to run the writing and review steps, a scheduled Claude session overnight with the paid path as backup. It gets the same structured input and has to pass the same code checks. I haven't switched over for good, because passing the code checks isn't the same as writing as well, and I'm comparing the two first.
 
 ## How one story moves through
 
