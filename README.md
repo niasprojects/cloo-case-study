@@ -6,7 +6,7 @@ Cloo is a small research companion that helps busy professionals keep up with th
 
 I wrote the first spec on November 5, so it took about three and a half weeks to get live. Every morning it reads a few hundred sources, picks what people in AI are talking about, checks each claim against the original, and writes it up for five kinds of readers. It launched with 12 lessons and 72 notes written for specific jobs, on about $100 a month of AI calls. I made the product and writing calls, and two AI coding agents wrote the code.
 
-Here's the real site on a phone as it looks in December, from the home page to the brief, through a story and into a lesson.
+Here's the real site on a phone as it looks in December, from the home page through a story and into Foundations.
 
 <p align="center">
   <img src="screens/demo.gif" alt="A short walk through readcloo.com on a phone" width="300">
@@ -34,9 +34,9 @@ The way I put it to myself while building was that it has to run like a well-oil
 
 I designed Cloo one person at a time. Setup asks one question, "Which of these sounds like you?", and the rest follows from the answer.
 
-| Today | A story | Foundations |
+| Home | A story | Foundations |
 | --- | --- | --- |
-| ![Today on a phone](screens/phone-today-dec.png) | ![A story's title card](screens/phone-story-cover.png) | ![Foundations on a phone](screens/phone-foundations-dec.png) |
+| ![Home on a phone](screens/phone-home-dec.png) | ![A story's title card](screens/phone-story-cover.png) | ![Foundations on a phone](screens/phone-foundations-dec.png) |
 
 If you build with AI, a model launch comes with what it changes about what you can ship and a check to run before you switch. If you work in sales or customer success, you get the same news from the customer's side. Investors get an honest read on what the evidence shows, and policy and legal readers get the rule that applies and who could be harmed. Skip the question and you get the general view.
 
@@ -70,7 +70,7 @@ On December 1 only one story went out. Four others got stuck overnight because C
 
 I noticed the brief was drifting toward general AI news that a busy person couldn't do much with. So now Cloo asks how much someone could actually use a story at work. General news that doesn't pass shows up as one headline instead of a full story, and good research gets the first places. I also went through the sources by hand. I added feeds on security, software engineering, multi-agent systems and robotics, and turned off feeds that were mostly opinion.
 
-The biggest lesson was money. Between December 1 and 3, Cloo spent about $75, and on December 4 there was no brief at all because the AI account had hit its limit. One step was sending whole papers into every call when it only needed a few sentences around each claim. I fixed that, added a daily allowance paced from what's left in the month, and made sure an answer Cloo already paid for is always saved before anything checks it. I also had Codex review the fix, and it found two more ways a day could go over, which are closed now. You can read more in [Working with a small budget](03-money.md).
+In early December spending reached the AI account's limit after three busy days, and the limit held. I traced the cost to one step that was being sent whole papers, then built spend controls around it. Those are a daily allowance paced from the month, a hard limit per story, and saving every paid answer before it gets checked. Codex reviewed them before they shipped. [Working with a small budget](03-money.md) has the detail.
 
 A smaller budget means fewer new stories some days, so I stopped padding the brief. It's three stories at most for now, and on a quiet day Today fills in with the best papers and frontier work from earlier in the week.
 

@@ -61,9 +61,9 @@ At the end, "For your work" has a note for your role card, a tool you can reuse 
 
 A week after launch I redesigned the app. The first version worked, but it had too many places, boxes and colors, and it was starting to feel generated. My rule for the redesign was to keep it as simple as possible and high quality, and to stop adding new places.
 
-| Home | Today | Foundations |
-| --- | --- | --- |
-| ![Home](screens/desktop-home.png) | ![Today](screens/desktop-today-dec.png) | ![Foundations](screens/desktop-foundations-dec.png) |
+| Home | Foundations |
+| --- | --- |
+| ![Home](screens/desktop-home.png) | ![Foundations](screens/desktop-foundations-dec.png) |
 
 The color is a deeper ink I called Midnight. The fonts are Petrona for reading and Figtree for the interface. I picked them partly because they aren't the fonts every AI app uses. Every story and topic gets a small drawn cover, so you can tell a paper about models from a chip story before you read a word. The yellow flowers from launch became one small white star, and words you can tap get a thin hand drawn underline.
 
