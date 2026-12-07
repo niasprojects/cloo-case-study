@@ -31,7 +31,13 @@ I put four controls in place. The Connector now gets about 600 characters around
 
 I asked Codex to review the controls as an outside engineer before they shipped. It found one more way a call could start near the end of a day's allowance and go over it, and that was fixed before merging.
 
-The result is that spending now follows a plan set at the start of each day. The trade off is fewer new stories in December, one or two a day, so the brief is three stories at most and quieter days fill with the best papers of the week.
+The result is that spending now follows a plan set at the start of each day.
+
+## Moving the writing off the paid path
+
+The controls kept spending inside the plan, but writing was still most of the cost, about $1 to $2.40 a story. So on December 7 I moved it. Each night a scheduled Claude session writes the stories on a subscription I already pay for, at no extra cost per story. It gets exactly the same input as the paid writer, and its draft goes through the same checks in code, so the quality bar doesn't move. The paid writer stays as a backup for anything the session doesn't finish.
+
+The plan is to move the checking steps the same way, which would leave paid calls only for breaking stories during the day and bring the AI bill down to a few dollars a month. Most of the $100 budget then becomes room to grow instead of the cost of running.
 
 ## How the cost came down
 

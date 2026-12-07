@@ -6,7 +6,7 @@ Cloo is a small research companion that helps busy professionals keep up with th
 
 I wrote the first spec on November 5, so it took about three and a half weeks to get live. Every morning it reads a few hundred sources, picks what people in AI are talking about, checks each claim against the original, and writes it up for five kinds of readers. It launched with 12 lessons and 72 notes written for specific jobs, on about $100 a month of AI calls. I made the product and writing calls, and two AI coding agents wrote the code.
 
-Here's the real site on a phone as it looks in December, from the home page through a story and into Foundations.
+Here's the real site on a phone as it looks in December, from the home page to Today, through a story and into Foundations.
 
 <p align="center">
   <img src="screens/demo.gif" alt="A short walk through readcloo.com on a phone" width="300">
@@ -34,9 +34,9 @@ The way I put it to myself while building was that it has to run like a well-oil
 
 I designed Cloo one person at a time. Setup asks one question, "Which of these sounds like you?", and the rest follows from the answer.
 
-| Home | A story | Foundations |
+| Today | A story | Foundations |
 | --- | --- | --- |
-| ![Home on a phone](screens/phone-home-dec.png) | ![A story's title card](screens/phone-story-cover.png) | ![Foundations on a phone](screens/phone-foundations-dec.png) |
+| ![Today on a phone](screens/phone-today-dec.png) | ![A story's title card](screens/phone-story-cover.png) | ![Foundations on a phone](screens/phone-foundations-dec.png) |
 
 If you build with AI, a model launch comes with what it changes about what you can ship and a check to run before you switch. If you work in sales or customer success, you get the same news from the customer's side. Investors get an honest read on what the evidence shows, and policy and legal readers get the rule that applies and who could be harmed. Skip the question and you get the general view.
 
@@ -72,7 +72,13 @@ I noticed the brief was drifting toward general AI news that a busy person could
 
 In early December spending reached the AI account's limit after three busy days, and the limit held. I traced the cost to one step that was being sent whole papers, then built spend controls around it. Those are a daily allowance paced from the month, a hard limit per story, and saving every paid answer before it gets checked. Codex reviewed them before they shipped. [Working with a small budget](03-money.md) has the detail.
 
-A smaller budget means fewer new stories some days, so I stopped padding the brief. It's three stories at most for now, and on a quiet day Today fills in with the best papers and frontier work from earlier in the week.
+Then I changed where the writing happens. Writing and reviewing a story was most of the cost, so each night a scheduled Claude session now writes the stories on a plan I already pay for. It gets exactly the same checked claims and sources the paid writer would, and its draft has to pass the same checks in code before it can be saved. The paid writer is still there as a backup for anything the session doesn't finish. The checking steps are moving the same way next, so paid calls are left for breaking stories during the day.
+
+The brief is three stories at most, and I'd rather show fewer than pad it. On a quiet day Today fills with the best of the week, with agents first, then how models work, then frontier research, and the landmark papers are always there. I also took a few weaker stories off the lists without deleting them, so old links still work.
+
+Stories can now carry a simple picture or a worked equation when it actually explains the idea, in the same style as the lessons. Every number in one has to come from a checked claim. The 27 Start here lessons and 18 lessons on agents have been written and checked the same nightly way, and I'm cutting each one down to about ten cards before they go live.
+
+I also kept the running costs down outside the AI calls. Test builds now only run for the live site and for branches I mark as previews, and the code checks run once per change instead of twice. And I fixed a caching mistake that was making pages slow, where Today kept skipping its own saved copy.
 
 On December 6 I redesigned the whole app. It's darker and calmer, with new fonts and small drawn covers for every story and topic. [The reader app](05-reader-app.md) walks through it.
 

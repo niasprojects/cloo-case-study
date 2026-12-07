@@ -25,6 +25,8 @@ Every decision here is mine. The coding agents proposed options, built them and 
 | Dec 1 | Research before general news. A story has to teach something you could use at work. | Busy people don't need more headlines. | Coverage of big news that isn't useful. |
 | Dec 6 | Go deep on product readers first, and mark the other jobs coming soon. | One great note beats six that are fine. | Breadth at launch. |
 | Dec 6 | Redesign to be as simple as possible, and stop adding new places. | The app was starting to feel generated. | Some features I liked, like a separate research tab. |
+| Dec 7 | Pictures and equations in stories only when they explain the idea, and every number in them must be checked. | A picture that doesn't help is decoration. | Most stories have none. |
+| Dec 7 | Today orders agents, then models, then frontier research, and landmark papers always show. | That's what readers come to Cloo to understand. | Some market and policy news sits lower. |
 
 ## Writing and teaching
 
@@ -70,6 +72,7 @@ Every decision here is mine. The coding agents proposed options, built them and 
 | Nov 29 | About $100 a month for all AI calls, enforced by caps, not by me checking bills daily. | Self-funded, and no daily hand steps. | Room for unplanned experiments. |
 | Dec 4 | A daily allowance paced from the month, every call counted at its worst case, and paid answers always saved first. | A monthly cap alone let a few busy days use most of the month. | Fewer new stories a day in December. |
 | Dec 6 | Three stories at most, and quiet days fill with the best of the week. | The budget covers one or two new stories a day. | A bigger daily brief. |
+| Dec 7 | Write stories in a nightly Claude session with the same checks, and keep the paid writer as a backup. | Writing was most of the cost. | Same-day writing for anything but breaking news. |
 
 ## Ownership
 
