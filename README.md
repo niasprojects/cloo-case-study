@@ -2,11 +2,11 @@
 
 I'm Parnia, a product manager working on agentic chatbots at a bank. I built Cloo on the side, and this is the story of why, how, and the calls I made along the way.
 
-Cloo is a daily AI brief and a library of short lessons for people who work near AI and want to actually understand it. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026. The tagline on the home page says it best. Stay current on AI without living on X.
+Cloo is a small research companion that helps busy professionals keep up with the AI frontier and actually understand it. Each morning there's a short brief, and underneath it a library of lessons on the ideas behind the research. It went live at [readcloo.com](https://readcloo.com) on November 29, 2026.
 
 I wrote the first spec on November 5, so it took about three and a half weeks to get live. Every morning it reads a few hundred sources, picks what people in AI are talking about, checks each claim against the original, and writes it up for five kinds of readers. It launched with 12 lessons and 72 notes written for specific jobs, on about $100 a month of AI calls. I made the product and writing calls, and two AI coding agents wrote the code.
 
-Here's the real site on a phone, from the home page to today's brief and into a lesson.
+Here's the real site on a phone as it looks in December, from the home page to the brief, through a story and into a lesson.
 
 <p align="center">
   <img src="screens/demo.gif" alt="A short walk through readcloo.com on a phone" width="300">
@@ -34,13 +34,15 @@ The way I put it to myself while building was that it has to run like a well-oil
 
 I designed Cloo one person at a time. Setup asks one question, "Which of these sounds like you?", and the rest follows from the answer.
 
-| One question at setup | A lesson | Every part ends "In short" | An optional quick check |
-| --- | --- | --- | --- |
-| ![Role cards](screens/phone-setup.png) | ![Weights lesson](screens/phone-weights-top.png) | ![Recap](screens/phone-weights-recap.png) | ![Quick check](screens/phone-weights-check.png) |
+| Today | A story | Foundations |
+| --- | --- | --- |
+| ![Today on a phone](screens/phone-today-dec.png) | ![A story's title card](screens/phone-story-cover.png) | ![Foundations on a phone](screens/phone-foundations-dec.png) |
 
-If you build with AI, a model launch comes with what it changes about what you can ship and a check to run before you switch. If you work in sales or customer success, you get the same news from the customer's side. Investors get an honest read on what the evidence shows, policy and legal readers get the rule that applies and who could be harmed, and students get the ideas they'll be expected to know. Skip the question and you get the Generalist view.
+If you build with AI, a model launch comes with what it changes about what you can ship and a check to run before you switch. If you work in sales or customer success, you get the same news from the customer's side. Investors get an honest read on what the evidence shows, and policy and legal readers get the rule that applies and who could be harmed. Skip the question and you get the general view.
 
-Everyone gets up to five stories at 6:00 every morning, never padded to hit a number, and lessons that take under nine minutes. If you've been away, Cloo shows you the big stories you missed first.
+For the beta I'm going deep on one of those first. Product readers get the most work, and the other jobs are marked coming soon. I'd rather have one note people would share with their team than six that are just fine.
+
+Stories are short cards you tap through, and you can save any story or lesson for later.
 
 ## How it works
 
@@ -62,13 +64,17 @@ What I can't tell yet is whether it actually helps people. As of December 1, Clo
 
 ## Since launch
 
-The first few days were mostly fixing what I saw once it was live.
+The first two weeks were mostly fixing what I saw once it was live.
 
 On December 1 only one story went out. Four others got stuck overnight because Cloo couldn't read their original source. Now a stuck story gets tried again every hour before 6:00, for free. I also found that one of the overnight alarms had quietly skipped a night, so those moved to the database's own timers.
 
-I noticed the brief was drifting toward general AI news that a busy person couldn't do much with. So now Cloo asks how much someone could actually use a story at work. If it's general news and the answer is not much, it shows up as one headline under "Also in the news" instead of a full story, which also saves the cost of writing it. Two of the five spots now go to new research.
+I noticed the brief was drifting toward general AI news that a busy person couldn't do much with. So now Cloo asks how much someone could actually use a story at work. General news that doesn't pass shows up as one headline instead of a full story, and good research gets the first places. I also went through the sources by hand. I added feeds on security, software engineering, multi-agent systems and robotics, and turned off feeds that were mostly opinion.
 
-Stories and lessons are now short cards you tap through, and the last card offers the next story, the lesson behind it, and a way to share.
+The biggest lesson was money. Between December 1 and 3, Cloo spent about $75, and on December 4 there was no brief at all because the AI account had hit its limit. One step was sending whole papers into every call when it only needed a few sentences around each claim. I fixed that, added a daily allowance paced from what's left in the month, and made sure an answer Cloo already paid for is always saved before anything checks it. I also had Codex review the fix, and it found two more ways a day could go over, which are closed now. You can read more in [Working with a small budget](03-money.md).
+
+A smaller budget means fewer new stories some days, so I stopped padding the brief. It's three stories at most for now, and on a quiet day Today fills in with the best papers and frontier work from earlier in the week.
+
+On December 6 I redesigned the whole app. It's darker and calmer, with new fonts and small drawn covers for every story and topic. [The reader app](05-reader-app.md) walks through it.
 
 ## How it started
 
@@ -111,7 +117,7 @@ And I'd write the voice down before writing any prompts. Writing was the trickie
 
 ## What I'm watching next
 
-To be honest about where it stands, the lessons already do the remembering and applying well, with recaps, diagrams, quick checks and a note for each role. The daily brief is newer, and the link from a news story down to the lesson underneath it isn't as visible on screen as I want yet. That's the next round of design work.
+To be honest about where it stands, the lessons already do the remembering and applying well, with recaps, diagrams, quick checks and a note for each role. The daily brief is newer, and the link from a news story down to the lesson underneath it still isn't as visible as I want. Lessons are also moving to a new style with simple box diagrams and math worked one step at a time.
 
 The number I care about most is the one I started with. I want Cloo readers to be the opposite of Henley's 61%, so I'll be asking beta readers whether they feel more caught up than when they started. Beyond that, the beta is really testing whether people come back without me nudging them, whether they reopen a lesson when it's been updated, and whether the role notes feel like they were written for their job. After that come custom pathways, interview prep, and a paid plan I want to try at around $10 a month.
 
