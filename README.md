@@ -80,8 +80,6 @@ I'd like readers to see the reasons too. The plan is a short public note on how 
 
 ## Since launch
 
-## Since launch
-
 The first two weeks were mostly fixing what I saw once it was live.
 
 On December 1 only one story went out. Four others got stuck overnight because Cloo couldn't read their original source. Now a stuck story gets tried again every hour before 6:00, for free. I also found that one of the overnight alarms had quietly skipped a night, so those moved to the database's own timers.
